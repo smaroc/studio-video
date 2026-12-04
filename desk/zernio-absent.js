@@ -6,7 +6,7 @@ export function zernioAbsent(phrase) {
   const panneau = el('div', 'zernioAbsent');
   const tete = el('div', 'zernioTete');
   tete.append(el('h3', '', 'Zernio n’est pas encore connecté'), el('p', 'muted', `${phrase} Le tournage et le montage marchent sans.`));
-  const lien = Object.assign(el('a', '', 'zernio.com'), {href: 'https://zernio.com', target: '_blank', rel: 'noopener'});
+  const lien = Object.assign(el('a', '', 'zernio.com'), {href: 'https://zernio.link/sophiene-maroc', target: '_blank', rel: 'noopener'});
   const etapes = el('ol', 'zernioEtapes');
   const li = (...x) => { const e = el('li'); e.append(...x); etapes.append(e); };
   li('Crée un compte sur ', lien, ', connecte tes réseaux et génère une clé d’API.');

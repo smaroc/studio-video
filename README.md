@@ -64,7 +64,7 @@ Ouvre http://127.0.0.1:4318. Le port se change avec la variable `PORT`.
 
 Sans Zernio, le tournage et le montage marchent normalement. La programmation, le planning et les statistiques restent inactifs.
 
-1. Crée un compte sur [zernio.com](https://zernio.com), connecte tes réseaux et génère une clé d'API.
+1. Crée un compte sur [Zernio](https://zernio.link/sophiene-maroc), connecte tes réseaux et génère une clé d'API.
 2. Mets la clé dans `~/.config/zernio/.env`, jamais dans le dépôt :
 
    ```
